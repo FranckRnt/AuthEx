@@ -1,4 +1,4 @@
-black==26.10.1
+black==26.12.0
 cffi==2.1.1
 click==8.5.1
 cryptography==51.0.1
